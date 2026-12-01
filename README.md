@@ -1,62 +1,62 @@
 # 👋 Hi, I'm Barbara Palumbo
 
 **Senior Backend & AI Systems Engineer (PHP 8+ | Symfony | Laravel | TypeScript)**  
-*Former 7-Year Berlin Resident | EU Citizen | Relocating Back to Berlin*
+*EU Citizen | Former 7-Year Berlin Resident | Relocating Back to Berlin*
 
-Experienced Senior Backend & Full-Stack Engineer with **8+ years of production experience** building scalable APIs, event-driven microservices, and SDK platforms for global SaaS and e-commerce scale-ups (commercetools, Contorion). Specialized in modern PHP 8+, API Governance, Observability, and agentic AI integration (RAG pipelines, OCR, LLM self-correction).
+Senior Backend & Full-Stack Engineer with **8+ years of software engineering experience**, including building APIs, event-driven services, and SDKs for SaaS and e-commerce companies (commercetools, Contorion). I work with modern PHP 8+ and TypeScript, care about API design and observability, and currently build LLM features with structured output, human review, and self-correction.
 
 ---
 
 ### 🚀 What I'm Building
 
-* 🧪 **[Hybrid Text Engine](https://github.com/barbara79/hybrid-text-engine)**: A small Next.js/TypeScript engine for LLM text generation with a self-correcting **Critic Loop**: the model scores its own draft and refines it when the score is below a threshold. Provider-agnostic runner interface, validated scores, and Jest tests covering failure cases. Modes for job applications, marketplace listings, and CV-vs-job-description comparison.
-* 🤖 **AI-Powered INCI Ingredient Analysis Platform** (In Progress): A Laravel 11 & Next.js application that scans product labels with OCR, retrieves ingredient data from the EU CosIng dataset (RAG), and applies a critic step to check LLM answers against that data and reduce hallucinations.
-* 🏗️ **Symfony DDD & Clean Architecture Template**: An open-source Symfony backend demonstrating Domain-Driven Design, Test-Driven Development, and contract-first API specs.
-* 🔌 **API & SDK Tooling**: Open-source modules demonstrating multi-language SDK automation, OpenAPI governance, and REST/GraphQL patterns.
-  
+* 📄 **[Doc Extract](https://github.com/barbara79/doc-extract)** (In Progress): A Laravel & Vue (Inertia) service that extracts data from PDF documents with an LLM (Gemini). Uploads are processed in a queue, each result gets a confidence-based status, and a review screen lets a person correct and approve it. Access is controlled with Laravel Policies.
+* 🧪 **[Hybrid Text Engine](https://github.com/barbara79/hybrid-text-engine)**: A Next.js/TypeScript engine for LLM text generation with a self-correcting **Critic Loop**: the model scores its own draft and refines it when the score is below a threshold. Includes a provider-agnostic runner interface and modes for job applications, marketplace listings, and CV-vs-job-description comparison.
+* 📱 **Smart Aura INCI** (In Progress, private repo): An Expo/React Native app that analyzes cosmetic and household product ingredient lists from a photo. Uses Gemini with a fixed JSON schema behind a Supabase Edge Function with rate limiting, tested with Jest and GitHub Actions.
 ---
+
 
 ### 🛠️ Tech Stack & Focus Areas
 
-**Backend & Core APIs:**  
-![PHP](https://img.shields.io/badge/-PHP%208%2B-777BB4?style=flat-square&logo=php&logoColor=white) ![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![REST API](https://img.shields.io/badge/-REST-000000?style=flat-square&logo=rest-api&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+**Backend & APIs:**  
+![PHP](https://img.shields.io/badge/-PHP%208%2B-777BB4?style=flat-square&logo=php&logoColor=white) ![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![REST](https://img.shields.io/badge/-REST-000000?style=flat-square) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
-**AI Engineering & Agentic Workflows:**  
-`RAG Architectures` • `LLM Evaluation (Critic Pattern)` • `OCR Label Scanning` • `Google Antigravity CLI` • `Cursor / Claude Code`
+**AI Engineering:**  
+`LLM Integration` • `Structured Output` • `Critic Pattern` • `Human-in-the-Loop Review` • `Claude Code` • `Cursor` • `Google Antigravity CLI`
 
-**Frontend & Dashboards:**  
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+**Frontend & Mobile:**  
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
-**Databases & Messaging:**  
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Databases, Messaging & DevOps:**  
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Architecture & Quality:**  
-`Domain-Driven Design (DDD)` • `Clean Architecture` • `Test-Driven Development (TDD)` • `API Governance` • `Event-Driven Systems` • `SQL Query Tuning`
+`Domain-Driven Design` • `Clean Architecture` • `Test-Driven Development` • `API Governance` • `Event-Driven Systems` • `SQL Query Tuning`
 
 **Observability:**  
-![Datadog](https://img.shields.io/badge/-Datadog-632CA6?style=flat-square&logo=datadog) ![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-000000?style=flat-square&logo=opentelemetry) ![New Relic](https://img.shields.io/badge/-New%20Relic-1CE783?style=flat-square&logo=new-relic&logoColor=black)
+![Datadog](https://img.shields.io/badge/-Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white) ![New Relic](https://img.shields.io/badge/-New%20Relic-1CE783?style=flat-square&logo=newrelic&logoColor=black)
 
 ---
 
-### 📈 Career Impact Highlights
+### 📈 Career Highlights
 
-* **8+ Years of Production Engineering:** Architectural ownership of PHP/Symfony and TypeScript APIs processing high-volume traffic for European SaaS and e-commerce platforms (**commercetools**, **Contorion**).
-* **API Committee Leadership:** Co-founded the internal API Design Committee at **commercetools**, defining REST guidelines, OpenAPI contract standards, and multi-language SDK automation.
-* **Full-Stack Observability:** Architected custom React observability dashboards integrated with Datadog, OpenTelemetry, and New Relic for real-time telemetry and alerting.
-* **Database & Query Performance:** Refactored complex MySQL execution paths and schema indexes, reducing query latency by up to 40% on mission-critical product catalogs.
-* **Enterprise Background:** Former Technical Buyer at **General Electric**, bringing end-to-end domain expertise in procurement workflows, vendor technical evaluation, and business requirement mapping.
+* **Independent AI & Architecture Work (Nov 2025 – Present):** Designing and building my own projects, including a PHP/Symfony API with DDD, TDD, and Clean Architecture, and LLM-powered applications such as Doc Extract and Hybrid Text Engine.
+* **APIs & SDKs at commercetools:** Built and maintained production SDKs in PHP, TypeScript, Java, and .NET, and designed REST and GraphQL APIs.
+* **API Design Committee:** Co-founded the internal committee at **commercetools**, defining REST guidelines, OpenAPI contract standards, and SDK automation.
+* **Observability:** Built a React observability dashboard from scratch.
+* **Backend at Contorion:** Developed PHP/Symfony services with Clean Architecture, state machines, and asynchronous processing with RabbitMQ.
+* **Database Performance:** Reduced query latency by refactoring complex MySQL queries and indexes.
+* **Business Background:** Former Technical Buyer at **General Electric**, with experience in procurement workflows, vendor evaluation, and requirements mapping.
 
 ---
 
 ### 🌍 Open to Opportunities in Berlin & Remote (Germany)
 
-* **EU Citizen (Italian)** — No visa or work permit required.
-* **Former 7-year Berlin resident** — Relocating back to Berlin.
+* **EU Citizen (Italian)**: no visa or work permit required.
 * **Open to Senior Backend & Full-Stack roles.**
 
 ### 🤝 Let's Connect!
 
-I love collaborative, asynchronous-friendly teams that value autonomy, continuous learning, and clean documentation. If you're building cool products or looking for a motivated backend engineer, let's chat!
+I enjoy collaborative, async-friendly teams that value autonomy, continuous learning, and clear documentation. If you're building something interesting and need a backend engineer, let's chat!
 
 📬 **Email:** [barbara.palumbo79@gmail.com](mailto:barbara.palumbo79@gmail.com)  
 💼 **LinkedIn:** [Barbara Palumbo](https://www.linkedin.com/in/barbara-palumbo-b3356a18b)  
