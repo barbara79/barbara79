@@ -41,7 +41,7 @@ Pragmatic, adaptable and curious: I enjoy turning ambiguous problems into simple
 ### 📈 Career Highlights
 
 * **Career Break & Learning (Nov 2025 – Present):** Designing and building my own projects, including a PHP/Symfony API with DDD, TDD, and Clean Architecture, and LLM-powered applications such as Doc Extract and Hybrid Text Engine.
-* **APIs & SDKs at commercetools:** Built and maintained production SDKs in PHP, TypeScript, Java, and .NET, and designed REST and GraphQL APIs.
+* **APIs & SDKs at commercetools(2019-2025):** Built and maintained production SDKs in PHP, TypeScript, Java, and .NET, and designed REST and GraphQL APIs.
 * **API Design Committee:** Co-founded the internal committee at **commercetools**, defining REST guidelines, OpenAPI contract standards, and SDK automation.
 * **Observability:** Built a React observability dashboard from scratch.
 * **Backend at Contorion:** Developed PHP/Symfony services with Clean Architecture, state machines, and asynchronous processing with RabbitMQ.
